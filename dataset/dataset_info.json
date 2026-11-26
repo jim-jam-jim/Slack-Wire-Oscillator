@@ -1,0 +1,81 @@
+{
+ "model": "M x'' + c x' + mu M g sgn(x') + Fs(x) = F(t), Fs = 2 k x (1 - a/sqrt(b^2+x^2)) H(|x|-h), k = EA/a",
+ "calibrated": {
+  "c": 0.03047770601668147,
+  "mu": 0.11619655141467097,
+  "m": 0.7496893378604188,
+  "thr": 0.03719520827600181,
+  "gamma": 0.12136540827335973,
+  "EA_N": 4.024816152325101,
+  "fc_hz": 4.110292199614845,
+  "k_N_per_m": 26.374942020479036,
+  "omega_n_rad_s": 26.520403224928053
+ },
+ "levels": {
+  "M_kg": [
+   0.05,
+   0.075,
+   0.1,
+   0.125,
+   0.15
+  ],
+  "b_m": [
+   0.1,
+   0.125,
+   0.15,
+   0.175,
+   0.2
+  ],
+  "h_m": [
+   0.01,
+   0.02,
+   0.028,
+   0.04,
+   0.05
+  ],
+  "free_release_m": [
+   0.08,
+   0.1,
+   0.12,
+   0.14
+  ],
+  "forced_A_N": [
+   0.3,
+   0.5,
+   0.7,
+   0.9,
+   1.2
+  ],
+  "forced_f_hz": [
+   1.0,
+   1.5,
+   2.0,
+   2.5,
+   2.9,
+   3.5,
+   4.0,
+   5.0,
+   6.0,
+   7.0,
+   8.5,
+   10.0
+  ]
+ },
+ "sampling": {
+  "free_hz": 1000,
+  "forced_hz": 500
+ },
+ "durations_s": {
+  "free": 3,
+  "forced": 10
+ },
+ "channels": {
+  "x": "displacement [m]",
+  "v": "velocity [m/s]",
+  "acc": "along-guide acceleration [m/s^2]",
+  "F": "applied force [N] (forced only)",
+  "T": "tension in each wire [N]",
+  "AZ": "logger-like accelerometer signal [g] from the calibrated sensor model"
+ },
+ "splits": "by configuration; experimental configuration (75 g, b = 15 cm, a = 15.26 cm) held out as test_experimental"
+}

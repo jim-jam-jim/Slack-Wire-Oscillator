@@ -1,0 +1,17 @@
+digraph G {
+  rankdir=TB; nodesep=0.25; ranksep=0.32; dpi=220;
+  node [shape=box, style="rounded,filled", fontname="serif", fontsize=12, fillcolor="#eef3fa", color="#3b5b8c", width=2.6];
+  edge [color="#3b5b8c", arrowsize=0.7];
+  subgraph cluster_exp { label="Experiments"; fontname="serif"; fontsize=12; color="#999999"; style=dashed;
+    T [label="Tensile test\n(7 specimens, Instron 3365)"]; R [label="Rig tests\n10 free + 10 forced records"]; }
+  L [label="String force law T(ε)\n(digitised curve + parametric fit)"];
+  P [label="Physics simulator\n(dead zone, friction, string damping)"];
+  S [label="Sensor model\n(axis, chatter, noise, AC coupling)"];
+  C [label="Calibration\n(differential evolution, two sensor hypotheses)"];
+  D [label="Synthetic dataset\n2,300 runs, 6 test families", fillcolor="#fdf1df", color="#b07a2a"];
+  I [label="Inverse models\nGP, CNN ensemble\n(decay → slack, stiffness)", fillcolor="#e8f4ea", color="#3d7a4a"];
+  F [label="Forward models\nPhysics, FIR, MLP, LSTM, Hybrid\n(force → displacement)", fillcolor="#e8f4ea", color="#3d7a4a"];
+  V [label="Validation on real rig records", fillcolor="#f6e6e6", color="#8c3b3b"];
+  W [label="Future: slow-time digital twin\nand vibration control", style="rounded,dashed", fillcolor="white"];
+  T -> L; L -> P; P -> S; S -> C; R -> C; C -> D; D -> I; D -> F; I -> V; F -> V; R -> V [style=dashed]; V -> W;
+}

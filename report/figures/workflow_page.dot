@@ -1,0 +1,71 @@
+digraph W {
+  graph [rankdir=TB, nodesep=0.22, ranksep=0.26, dpi=250, size="6.6,9.6", ratio=compress, fontname="serif", newrank=true];
+  node  [shape=plain, fontname="serif", fontsize=11];
+  edge  [color="#33506e", arrowsize=0.7, penwidth=1.2];
+
+  P1 [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="5" bgcolor="#eaf1f9" color="#33506e" style="rounded">
+    <tr><td align="left"><b>1. EXPERIMENTAL PROGRAMME</b></td></tr>
+    <tr><td align="left">Rig: M = 75 g, b = 15 cm, a = 15.26 cm, h = 2.8 cm<br align="left"/>
+    Tensile test of the wire (7 specimens)<br align="left"/>
+    10 free-vibration tests (release and decay)<br align="left"/>
+    10 forced tests on the shaker, F(t) = A sin 2πft</td></tr></table>>];
+
+  P2 [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="5" bgcolor="#eaf1f9" color="#33506e" style="rounded">
+    <tr><td align="left"><b>2. FFT ANALYSIS OF THE MEASURED DATA</b></td></tr>
+    <tr><td align="left">Spectra of free and forced responses<br align="left"/>
+    Forcing frequency f and amplitude A from the force channel<br align="left"/>
+    x(t) from acceleration: X(ω) = −A(ω)/ω², inverse FFT</td></tr></table>>];
+
+  P3 [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="5" bgcolor="#f4eefa" color="#5b3b8c" style="rounded">
+    <tr><td align="left"><b>3. MATHEMATICAL MODEL</b></td></tr>
+    <tr><td align="left">F<sub>s</sub>(x) = 2kx(1 − a/√(b²+x²)) H(|x| − h),  k = EA/a<br align="left"/>
+    Free: Mẍ + cẋ + μMg sgn(ẋ) + F<sub>s</sub>(x) = 0<br align="left"/>
+    Forced: Mẍ + cẋ + μMg sgn(ẋ) + F<sub>s</sub>(x) = A sin 2πft<br align="left"/>
+    Tangent stiffness, energy, backbone curve T(A)</td></tr></table>>];
+
+  P4 [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="5" bgcolor="#f4eefa" color="#5b3b8c" style="rounded">
+    <tr><td align="left"><b>4. NUMERICAL METHODS</b></td></tr>
+    <tr><td align="left">RK4 (fixed step), RK45 with event detection at |x| = h,<br align="left"/>
+    Newmark-β (average acceleration), central difference<br align="left"/>
+    Accuracy and cost compared; numerical response x<sub>n</sub>(t)</td></tr></table>>];
+
+  P5 [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="5" bgcolor="#f4eefa" color="#5b3b8c" style="rounded">
+    <tr><td align="left"><b>5. CALIBRATION</b></td></tr>
+    <tr><td align="left">EA, c, μ fitted to the free-vibration tests<br align="left"/>
+    (burst timing, burst size, waveform; differential evolution)<br align="left"/>
+    x<sub>n</sub>(t) for every experiment</td></tr></table>>];
+
+  P6 [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="5" bgcolor="#fdf3e3" color="#a8741f" style="rounded">
+    <tr><td align="left"><b>6. DATASET GENERATION (VIRTUAL EXPERIMENTS)</b></td></tr>
+    <tr><td align="left">125 configurations: M (50–150 g) × b (10–20 cm) × natural length a (h = 1–5 cm)<br align="left"/>
+    500 free runs (x<sub>0</sub> = 8–14 cm) and 7,500 forced runs (A = 0.3–1.2 N, f = 1–10 Hz)<br align="left"/>
+    Each run: x, ẋ, ẍ, F, wire tension, accelerometer signal with sensor noise</td></tr></table>>];
+
+  P7 [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="5" bgcolor="#fdf3e3" color="#a8741f" style="rounded">
+    <tr><td align="left"><b>7. FFT OF THE WHOLE DATASET</b></td></tr>
+    <tr><td align="left">Same pipeline as step 2 on all 8,000 runs<br align="left"/>
+    Dominant frequency, harmonics, x<sub>FFT</sub>(t) compared with x<sub>n</sub>(t)</td></tr></table>>];
+
+  P8 [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="5" bgcolor="#e9f5ec" color="#2f7a45" style="rounded">
+    <tr><td align="left"><b>8. DATA-DRIVEN (ML / AI) MODELS</b></td></tr>
+    <tr><td align="left">Response models: MLP, gradient boosting (M, b, a, A, f → amplitude, engagement rate)<br align="left"/>
+    LSTM: F(t) → x(t)<br align="left"/>
+    Inverse CNN ensemble: measured free decay → M, b, h<br align="left"/>
+    LSTM trained on the experimental records</td></tr></table>>];
+
+  P9 [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="5" bgcolor="#f8e9e9" color="#8c3b3b" style="rounded">
+    <tr><td align="left"><b>9. COMPARISON: EXPERIMENT vs NUMERICAL vs ML</b></td></tr>
+    <tr><td align="left">Engagement rate, response amplitude, frequency content, time histories<br align="left"/>
+    Held-out rig configuration; held-out experimental records</td></tr></table>>];
+
+  P10 [label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="5" bgcolor="#ffffff" color="#777777" style="rounded,dashed">
+    <tr><td align="left"><b>10. APPLICATIONS AND FUTURE WORK</b></td></tr>
+    <tr><td align="left">Tuned vibration absorber and energy harvesting<br align="left"/>
+    Tests at other configurations, along-guide sensor<br align="left"/>
+    Hybrid physics–ML model, digital twin</td></tr></table>>];
+
+  P1 -> P2;  P1 -> P3 [label=" tensile → EA", fontsize=9, fontname="serif"];
+  P3 -> P4;  P2 -> P5;  P4 -> P5;  P5 -> P6;  P6 -> P7;  P7 -> P8;  P6 -> P8;
+  P8 -> P9;  P2 -> P9 [style=dashed];  P5 -> P9 [style=dashed, label=" x_n(t)", fontsize=9, fontname="serif"];  P9 -> P10;
+  {rank=same; P2; P3}
+}

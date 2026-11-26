@@ -1,0 +1,193 @@
+{
+ "fs_hz": 1000.0,
+ "integrator_dt_s": 0.0002,
+ "calibration": {
+  "shared": {
+   "h1": 0.04946050010507195,
+   "h2": 0.03332468748861611,
+   "d1": 0.03619280658100898,
+   "d2": 0.003212948287393149,
+   "Fc": 0.1795743424232832,
+   "c": 0.31526146507361563,
+   "c_s": 1.5367707756804259,
+   "m": 0.8992036274283068,
+   "thr": 0.06595632122059972,
+   "gamma": 0.06629627946007322,
+   "gauge_mm": 369.85970069545937,
+   "fc_hp_hz": 1.477480507996925,
+   "axis": "normal"
+  },
+  "axis": "normal",
+  "axis_scores": {
+   "x": 0.5112567612753887,
+   "normal": 0.3077994492849663
+  },
+  "free_runs": {
+   "Free_T1": {
+    "role": "fit",
+    "x0_m": 0.12000000000000002,
+    "release_s": 0.175,
+    "nmse": 0.11105836955830005
+   },
+   "Free_T4": {
+    "role": "fit",
+    "x0_m": -0.07999999999999999,
+    "release_s": 0.35,
+    "nmse": 0.48313285853260646
+   },
+   "Free_T7": {
+    "role": "fit",
+    "x0_m": -0.15,
+    "release_s": 0.09999999999999999,
+    "nmse": 0.28467729104012623
+   },
+   "Free_T2": {
+    "role": "validation",
+    "x0_m": 0.13000000000000003,
+    "release_s": 0.19999999999999998,
+    "nmse": 0.22175776669161532
+   },
+   "Free_T5": {
+    "role": "validation",
+    "x0_m": -0.15,
+    "release_s": 0.0,
+    "nmse": 0.4328633301348287
+   },
+   "Free_T9": {
+    "role": "validation",
+    "x0_m": 0.13000000000000003,
+    "release_s": 0.024999999999999998,
+    "nmse": 0.18459420008786723
+   },
+   "Free_T10": {
+    "role": "validation",
+    "x0_m": -0.06999999999999999,
+    "release_s": 0.3,
+    "nmse": 0.391982500225554
+   }
+  },
+  "forced_runs": {
+   "Forced_Sample1_T1": {
+    "force_std_N": 1.4997884186649117,
+    "N_per_logger_unit": 1472.1078385335852,
+    "stat_err": 0.46720705977965615,
+    "meas_rms_g": 0.02039556742464858,
+    "model_rms_g": 0.03080997518157994,
+    "meas_bursts_per_s": 3.222580286698522,
+    "model_bursts_per_s": 1.222358039782198
+   },
+   "Forced_Sample1_T2": {
+    "force_std_N": 1.4997884186649117,
+    "N_per_logger_unit": 1454.2763639809968,
+    "stat_err": 0.4012164726280803,
+    "meas_rms_g": 0.02098218549740455,
+    "model_rms_g": 0.02512947014278776,
+    "meas_bursts_per_s": 2.7780864540504497,
+    "model_bursts_per_s": 0.8889876652961439
+   },
+   "Forced_Sample1_T3": {
+    "force_std_N": 1.4997884186649117,
+    "N_per_logger_unit": 1457.7977362776091,
+    "stat_err": 0.5700394689661037,
+    "meas_rms_g": 0.021228867006480474,
+    "model_rms_g": 0.03155004647937076,
+    "meas_bursts_per_s": 3.222580286698522,
+    "model_bursts_per_s": 1.0001111234581619
+   },
+   "Forced_Sample1_T4": {
+    "force_std_N": 0.632455532033676,
+    "N_per_logger_unit": 893.7224026822466,
+    "stat_err": 0.4301169888921078,
+    "meas_rms_g": 0.0016580265294215061,
+    "model_rms_g": 0.0031935975166032596,
+    "meas_bursts_per_s": 0.0,
+    "model_bursts_per_s": 0.0
+   },
+   "Forced_Sample1_T5": {
+    "force_std_N": 1.4997884186649117,
+    "N_per_logger_unit": 376.30185965592153,
+    "stat_err": 0.0009097746490848977,
+    "meas_rms_g": 0.0027248870540731627,
+    "model_rms_g": 0.0028073284538893835,
+    "meas_bursts_per_s": 0.0,
+    "model_bursts_per_s": 0.0
+   },
+   "Forced_Sample1_T6": {
+    "force_std_N": 1.4997884186649117,
+    "N_per_logger_unit": 1470.526596743523,
+    "stat_err": 0.34513811127837934,
+    "meas_rms_g": 0.017967237170825136,
+    "model_rms_g": 0.02691408060509263,
+    "meas_bursts_per_s": 2.444716079564396,
+    "model_bursts_per_s": 1.1112345816201799
+   },
+   "Forced_Sample1_T7": {
+    "force_std_N": 2.0000000000000004,
+    "N_per_logger_unit": 1379.3831478760617,
+    "stat_err": 0.1162848194334897,
+    "meas_rms_g": 0.03720603732113503,
+    "model_rms_g": 0.04513821424485177,
+    "meas_bursts_per_s": 2.889209912212468,
+    "model_bursts_per_s": 1.7779753305922879
+   },
+   "Forced_Sample1_T8": {
+    "force_std_N": 2.6670428643266484,
+    "N_per_logger_unit": 1822.3897212233342,
+    "stat_err": 0.12081124391672417,
+    "meas_rms_g": 0.036498725316778904,
+    "model_rms_g": 0.049819844405549485,
+    "meas_bursts_per_s": 2.889209912212468,
+    "model_bursts_per_s": 2.2224691632403597
+   },
+   "Forced_Sample1_T9": {
+    "force_std_N": 2.6670428643266484,
+    "N_per_logger_unit": 1833.7693002268768,
+    "stat_err": 0.18199333305577312,
+    "meas_rms_g": 0.03802296913473115,
+    "model_rms_g": 0.053829088865471116,
+    "meas_bursts_per_s": 2.889209912212468,
+    "model_bursts_per_s": 1.8890987887543058
+   },
+   "Forced_Sample1_T10": {
+    "force_std_N": 2.6670428643266484,
+    "N_per_logger_unit": 1830.6119028911216,
+    "stat_err": 0.1810261164639744,
+    "meas_rms_g": 0.04118874702479995,
+    "model_rms_g": 0.05608734311783172,
+    "meas_bursts_per_s": 2.7780864540504497,
+    "model_bursts_per_s": 1.6668518724302699
+   }
+  },
+  "force_std_N": 1.4997884186649117,
+  "force_scale_N_per_unit": 1464.162166510566,
+  "force_amp_range_N": [
+   0.6363063367098047,
+   5.302552805915039
+  ]
+ },
+ "sizes": {
+  "free": 500,
+  "sine": 500,
+  "sweep": 100,
+  "random": 300,
+  "deg_seq": 25,
+  "deg_pts": 30
+ },
+ "slack_levels_x_nominal": [
+  0.5,
+  0.75,
+  1.0,
+  1.25,
+  1.5
+ ],
+ "nominal_slack_m": 0.04139259379684403,
+ "held_out_slack_level": 1.25,
+ "channels": {
+  "AZ": "logger-like acceleration [g] (AC coupled, noise, chatter, quantised)",
+  "Force": "measured applied force [N] (+2% noise)",
+  "x,v,a": "true displacement [m], velocity [m/s], along-guide acceleration [m/s^2]",
+  "f": "true applied force [N]",
+  "T1,T2": "true string tensions [N]",
+  "taut1,taut2": "string taut flags"
+ }
+}

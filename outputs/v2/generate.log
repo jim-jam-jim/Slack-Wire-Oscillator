@@ -1,0 +1,13 @@
+125 configurations
+free done: 500
+  forced 1500/7500
+  forced 3000/7500
+  forced 4500/7500
+  forced 6000/7500
+  forced 7500/7500
+forced done: 7500
+split
+train                89
+test                 19
+val                  16
+test_experimental     1

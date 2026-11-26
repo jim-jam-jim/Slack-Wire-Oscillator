@@ -1,0 +1,28 @@
+{
+ "free_runs": 500,
+ "forced_runs": 7500,
+ "configurations": 125,
+ "free_runs_with_engagement_%": 68.4,
+ "forced_runs_with_engagement_%": 49.64,
+ "forced_exceeding_rod_%": 6.693333333333333,
+ "natural_length_range_cm": [
+  10.04987562112089,
+  20.6155281280883
+ ],
+ "k_range_N_per_m": [
+  19.52322602320994,
+  40.04841755321348
+ ],
+ "split_runs_forced": {
+  "train": 5340,
+  "test": 1140,
+  "val": 960,
+  "test_experimental": 60
+ },
+ "split_runs_free": {
+  "train": 356,
+  "test": 76,
+  "val": 64,
+  "test_experimental": 4
+ }
+}

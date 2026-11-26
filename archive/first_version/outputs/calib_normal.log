@@ -1,0 +1,120 @@
+differential_evolution step 1: f(x)= 0.7983345742450583
+differential_evolution step 2: f(x)= 0.7983345742450583
+differential_evolution step 3: f(x)= 0.6453637581377588
+differential_evolution step 4: f(x)= 0.6453637581377588
+differential_evolution step 5: f(x)= 0.6453637581377588
+differential_evolution step 6: f(x)= 0.493613915877214
+differential_evolution step 7: f(x)= 0.493613915877214
+differential_evolution step 8: f(x)= 0.493613915877214
+differential_evolution step 9: f(x)= 0.493613915877214
+differential_evolution step 10: f(x)= 0.493613915877214
+differential_evolution step 11: f(x)= 0.493613915877214
+differential_evolution step 12: f(x)= 0.493613915877214
+differential_evolution step 13: f(x)= 0.493613915877214
+differential_evolution step 14: f(x)= 0.493613915877214
+differential_evolution step 15: f(x)= 0.493613915877214
+differential_evolution step 16: f(x)= 0.493613915877214
+differential_evolution step 17: f(x)= 0.493613915877214
+differential_evolution step 18: f(x)= 0.493613915877214
+differential_evolution step 19: f(x)= 0.493613915877214
+differential_evolution step 20: f(x)= 0.493613915877214
+differential_evolution step 21: f(x)= 0.493613915877214
+differential_evolution step 22: f(x)= 0.493613915877214
+differential_evolution step 23: f(x)= 0.493613915877214
+differential_evolution step 24: f(x)= 0.450692006971725
+differential_evolution step 25: f(x)= 0.450692006971725
+differential_evolution step 26: f(x)= 0.450692006971725
+differential_evolution step 27: f(x)= 0.450692006971725
+differential_evolution step 28: f(x)= 0.450692006971725
+differential_evolution step 29: f(x)= 0.450692006971725
+differential_evolution step 30: f(x)= 0.450692006971725
+differential_evolution step 31: f(x)= 0.450692006971725
+differential_evolution step 32: f(x)= 0.450692006971725
+differential_evolution step 33: f(x)= 0.40085816512463673
+differential_evolution step 34: f(x)= 0.40085816512463673
+differential_evolution step 35: f(x)= 0.40085816512463673
+differential_evolution step 36: f(x)= 0.40085816512463673
+differential_evolution step 37: f(x)= 0.40085816512463673
+differential_evolution step 38: f(x)= 0.40085816512463673
+differential_evolution step 39: f(x)= 0.37752274219873666
+differential_evolution step 40: f(x)= 0.37752274219873666
+differential_evolution step 41: f(x)= 0.3678427022588588
+differential_evolution step 42: f(x)= 0.3678427022588588
+differential_evolution step 43: f(x)= 0.3678427022588588
+differential_evolution step 44: f(x)= 0.3678427022588588
+differential_evolution step 45: f(x)= 0.3678427022588588
+differential_evolution step 46: f(x)= 0.3678427022588588
+differential_evolution step 47: f(x)= 0.3678427022588588
+differential_evolution step 48: f(x)= 0.3678427022588588
+differential_evolution step 49: f(x)= 0.3678427022588588
+differential_evolution step 50: f(x)= 0.3678427022588588
+differential_evolution step 51: f(x)= 0.35665018173839513
+differential_evolution step 52: f(x)= 0.35665018173839513
+differential_evolution step 53: f(x)= 0.356302194439893
+differential_evolution step 54: f(x)= 0.31451936275436626
+differential_evolution step 55: f(x)= 0.31451936275436626
+differential_evolution step 56: f(x)= 0.31451936275436626
+differential_evolution step 57: f(x)= 0.31451936275436626
+differential_evolution step 58: f(x)= 0.31451936275436626
+differential_evolution step 59: f(x)= 0.31451936275436626
+differential_evolution step 60: f(x)= 0.31451936275436626
+shared params: {
+ "h1": 0.04946050010507195,
+ "h2": 0.03332468748861611,
+ "d1": 0.03619280658100898,
+ "d2": 0.003212948287393149,
+ "Fc": 0.1795743424232832,
+ "c": 0.31526146507361563,
+ "c_s": 1.5367707756804259,
+ "m": 0.8992036274283068,
+ "thr": 0.06595632122059972,
+ "gamma": 0.06629627946007322,
+ "gauge_mm": 369.85970069545937,
+ "fc_hp_hz": 1.477480507996925,
+ "axis": "normal"
+}
+ref loss (normalised MSE): 0.31451936275436626
+{
+ "Free_T1": {
+  "role": "fit",
+  "x0_m": 0.12000000000000002,
+  "release_s": 0.175,
+  "nmse": 0.11105836955830005
+ },
+ "Free_T4": {
+  "role": "fit",
+  "x0_m": -0.07999999999999999,
+  "release_s": 0.35,
+  "nmse": 0.48313285853260646
+ },
+ "Free_T7": {
+  "role": "fit",
+  "x0_m": -0.15,
+  "release_s": 0.09999999999999999,
+  "nmse": 0.28467729104012623
+ },
+ "Free_T2": {
+  "role": "validation",
+  "x0_m": 0.13000000000000003,
+  "release_s": 0.19999999999999998,
+  "nmse": 0.22175776669161532
+ },
+ "Free_T5": {
+  "role": "validation",
+  "x0_m": -0.15,
+  "release_s": 0.0,
+  "nmse": 0.4328633301348287
+ },
+ "Free_T9": {
+  "role": "validation",
+  "x0_m": 0.13000000000000003,
+  "release_s": 0.024999999999999998,
+  "nmse": 0.18459420008786723
+ },
+ "Free_T10": {
+  "role": "validation",
+  "x0_m": -0.06999999999999999,
+  "release_s": 0.3,
+  "nmse": 0.391982500225554
+ }
+}

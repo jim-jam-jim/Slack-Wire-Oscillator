@@ -1,0 +1,16 @@
+digraph G {
+  rankdir=TB; nodesep=0.25; ranksep=0.3; dpi=220;
+  node [shape=box, style="rounded,filled", fontname="serif", fontsize=12, fillcolor="#eef3fa", color="#3b5b8c", width=2.6];
+  edge [color="#3b5b8c", arrowsize=0.7];
+  subgraph cluster_e { label="Experiments (M = 75 g, b = 15 cm, a = 15.26 cm)"; fontname="serif"; fontsize=12; color="#999999"; style=dashed;
+    T [label="Tensile test\n(7 specimens)"]; FV [label="Free vibration\n10 records"]; FO [label="Forced vibration\n10 records, F(t) = A sin ωt"]; }
+  Q [label="FFT analysis\nA, f, spectra, x(t) by FFT integration"];
+  MM [label="Mathematical model\nM ẍ + c ẋ + μMg sgn(ẋ) + F_s(x) = F(t)\n(free and forced)"];
+  C [label="Calibration of EA, c, μ\non free-vibration records"];
+  N [label="Numerical response x_n(t)\nfor each experiment"];
+  D [label="Dataset: 125 configurations\n(M, b, natural length) × free and forced\n8,000 runs", fillcolor="#fdf1df", color="#b07a2a"];
+  ML [label="Data-driven models\nresponse prediction (GBM, MLP, LSTM)\ninverse identification (CNN)\nexperimental-data LSTM", fillcolor="#e8f4ea", color="#3d7a4a"];
+  CMP [label="Comparison\nexperiment vs numerical vs ML", fillcolor="#f6e6e6", color="#8c3b3b"];
+  FW [label="Future: vibration absorber design,\nenergy harvesting, digital twin", style="rounded,dashed", fillcolor="white"];
+  T -> MM; FV -> Q; FO -> Q; Q -> C; MM -> C; C -> N; C -> D; D -> ML; N -> CMP; ML -> CMP; Q -> CMP [style=dashed]; CMP -> FW;
+}

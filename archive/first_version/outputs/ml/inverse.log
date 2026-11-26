@@ -1,0 +1,120 @@
+C:\Users\Aryan Raj\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:455: ConvergenceWarning: The optimal value found for dimension 2 of parameter k1__k2__length_scale is close to the specified upper bound 1000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\Aryan Raj\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:455: ConvergenceWarning: The optimal value found for dimension 3 of parameter k1__k2__length_scale is close to the specified upper bound 1000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\Aryan Raj\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:455: ConvergenceWarning: The optimal value found for dimension 9 of parameter k1__k2__length_scale is close to the specified upper bound 1000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\Aryan Raj\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:455: ConvergenceWarning: The optimal value found for dimension 16 of parameter k1__k2__length_scale is close to the specified upper bound 1000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\Aryan Raj\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:455: ConvergenceWarning: The optimal value found for dimension 6 of parameter k1__k2__length_scale is close to the specified upper bound 1000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\Aryan Raj\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:455: ConvergenceWarning: The optimal value found for dimension 12 of parameter k1__k2__length_scale is close to the specified upper bound 1000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\Aryan Raj\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:455: ConvergenceWarning: The optimal value found for dimension 13 of parameter k1__k2__length_scale is close to the specified upper bound 1000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\Aryan Raj\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:455: ConvergenceWarning: The optimal value found for dimension 14 of parameter k1__k2__length_scale is close to the specified upper bound 1000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\Aryan Raj\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:455: ConvergenceWarning: The optimal value found for dimension 15 of parameter k1__k2__length_scale is close to the specified upper bound 1000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+C:\Users\Aryan Raj\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:455: ConvergenceWarning: The optimal value found for dimension 18 of parameter k1__k2__length_scale is close to the specified upper bound 1000.0. Increasing the bound and calling fit again may find a better value.
+  warnings.warn(
+train 749 val 198
+fitting GP ...
+fitting CNN ensemble ...
+  CNN seed 0: best val NLL -0.479
+  CNN seed 1: best val NLL -0.439
+  CNN seed 2: best val NLL -0.472
+  CNN seed 3: best val NLL -0.457
+  CNN seed 4: best val NLL -0.491
+{
+ "GP": {
+  "test (seen slack levels)": {
+   "slack_factor": {
+    "MAE": 0.18295442232720063,
+    "MAPE_%": 25.315679071889953,
+    "R2": 0.5353121592492933,
+    "cover95_%": 97.87234042553192
+   },
+   "k_factor": {
+    "MAE": 0.06404823798241932,
+    "MAPE_%": 6.378712865721274,
+    "R2": 0.5526681274396281,
+    "cover95_%": 97.87234042553192
+   }
+  },
+  "test_unseen_slack (1.25x)": {
+   "slack_factor": {
+    "MAE": 0.15445190969826153,
+    "MAPE_%": 12.391116222051721,
+    "R2": -30.79829920314513,
+    "cover95_%": 94.33962264150944
+   },
+   "k_factor": {
+    "MAE": 0.08209203513253774,
+    "MAPE_%": 8.078991833060854,
+    "R2": 0.2589918490209332,
+    "cover95_%": 85.84905660377359
+   }
+  },
+  "degradation test sequences": {
+   "slack_factor": {
+    "MAE": 0.12410325735935807,
+    "MAPE_%": 10.611987937529499,
+    "R2": 0.2771651954917236,
+    "cover95_%": 97.33333333333334
+   },
+   "k_factor": {
+    "MAE": 0.061180109581966624,
+    "MAPE_%": 7.573849368244226,
+    "R2": 0.48485753034788215,
+    "cover95_%": 94.0
+   }
+  }
+ },
+ "CNN ensemble": {
+  "test (seen slack levels)": {
+   "slack_factor": {
+    "MAE": 0.10062745958566666,
+    "MAPE_%": 12.467519760131836,
+    "R2": 0.8779526948928833,
+    "cover95_%": 95.74468085106383
+   },
+   "k_factor": {
+    "MAE": 0.06053158640861511,
+    "MAPE_%": 6.039138317108154,
+    "R2": 0.5653254389762878,
+    "cover95_%": 97.87234042553192
+   }
+  },
+  "test_unseen_slack (1.25x)": {
+   "slack_factor": {
+    "MAE": 0.12362062931060791,
+    "MAPE_%": 9.92386531829834,
+    "R2": -17.383499145507812,
+    "cover95_%": 88.67924528301887
+   },
+   "k_factor": {
+    "MAE": 0.07641597837209702,
+    "MAPE_%": 7.663725852966309,
+    "R2": 0.37685418128967285,
+    "cover95_%": 89.62264150943396
+   }
+  },
+  "degradation test sequences": {
+   "slack_factor": {
+    "MAE": 0.06445195525884628,
+    "MAPE_%": 5.050988674163818,
+    "R2": 0.7100892066955566,
+    "cover95_%": 96.66666666666667
+   },
+   "k_factor": {
+    "MAE": 0.04859001189470291,
+    "MAPE_%": 6.010508060455322,
+    "R2": 0.6854104995727539,
+    "cover95_%": 96.66666666666667
+   }
+  }
+ }
+}
+saved plots to D:\BTP\outputs\ml
+EXIT 0

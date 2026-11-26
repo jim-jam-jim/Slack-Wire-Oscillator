@@ -1,0 +1,55 @@
+  inverse CNN seed 0: val NLL 0.068
+  inverse CNN seed 1: val NLL 0.100
+  inverse CNN seed 2: val NLL 0.083
+  inverse CNN seed 3: val NLL 0.046
+  inverse CNN seed 4: val NLL 0.052
+{
+ "M": {
+  "mean": 0.07584644854068756,
+  "spread": 0.017659863457083702,
+  "true": 0.075,
+  "error_%": 1.1285940408706665
+ },
+ "b": {
+  "mean": 0.14556381106376648,
+  "spread": 0.005555153824388981,
+  "true": 0.15,
+  "error_%": 2.957463026046753
+ },
+ "h": {
+  "mean": 0.002095703035593033,
+  "spread": 0.003277066396549344,
+  "true": 0.028,
+  "error_%": 92.51535034179688
+ }
+}
+{
+ "Forced_Sample1_T7": {
+  "NRMSE_experimental_LSTM": 0.3034012534685614,
+  "NRMSE_numerical": 1.277006634722954,
+  "corr_experimental_LSTM": 0.9532472968724318,
+  "corr_numerical": -0.0691589904576348,
+  "rms_measured_g": 0.03720357185045141,
+  "rms_LSTM_g": 0.0368052242435676,
+  "rms_numerical_g": 0.0134243351376756
+ },
+ "Forced_Sample1_T10": {
+  "NRMSE_experimental_LSTM": 0.5495381364270921,
+  "NRMSE_numerical": 1.9733962325835253,
+  "corr_experimental_LSTM": 0.8594371313606639,
+  "corr_numerical": 0.02069611399473207,
+  "rms_measured_g": 0.04118698840095784,
+  "rms_LSTM_g": 0.033470023895534426,
+  "rms_numerical_g": 0.057858870280877946
+ },
+ "Forced_Sample1_T5": {
+  "NRMSE_experimental_LSTM": 35.025175227460245,
+  "NRMSE_numerical": 11.20818437309778,
+  "corr_experimental_LSTM": 0.31575692003428063,
+  "corr_numerical": -0.051435776623871304,
+  "rms_measured_g": 0.002728066400530104,
+  "rms_LSTM_g": 0.06591616063882018,
+  "rms_numerical_g": 0.02019704773986145
+ }
+}
+EXIT 0

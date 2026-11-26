@@ -1,0 +1,37 @@
+free done
+sine done
+sweeps done
+random done
+replay done
+degrade done
+family      split            
+degrade     test                 150
+            train                450
+            val                  150
+free        test                  47
+            test_unseen_slack    106
+            train                299
+            val                   48
+random      test                  35
+            test_unseen_slack     54
+            train                182
+            val                   29
+replay      test                   5
+            test_unseen_slack     10
+            train                 30
+            val                    5
+sine        test                  45
+            test_unseen_slack    107
+            train                301
+            val                   47
+sweep_down  test                   6
+            test_unseen_slack     18
+            train                 66
+            val                   10
+sweep_up    test                   6
+            test_unseen_slack     18
+            train                 66
+            val                   10
+dtype: int64
+saved to D:\BTP\outputs\synthetic_checks
+EXIT 0

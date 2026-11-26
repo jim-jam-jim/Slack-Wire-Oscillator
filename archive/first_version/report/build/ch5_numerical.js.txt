@@ -1,0 +1,33 @@
+  h2("4.4 State-space form"),
+  p("With the state z = [x, ẋ]^{T}, the equations of motion become ż_{1} = z_{2} and ż_{2} = [F(t) − c z_{2} − μMg sgn(z_{2}) − F_{s}(z_{1})]/M. The restoring force has a kink at |x| = h and the friction term a jump at ẋ = 0, so the choice of numerical method matters. This is examined in Chapter 5."),
+
+  // =====================================================================================
+  h1("5. NUMERICAL METHODS"),
+  h2("5.1 Methods considered"),
+  p("Four time-integration methods were implemented in Python and compared. In all of them the sign function of the friction force was smoothed as tanh(ẋ/v_{ε}) with v_{ε} = 1 mm/s."),
+  bl([
+    "**Fourth-order Runge–Kutta (RK4)** with a fixed time step Δt. It is explicit and simple, and easily vectorised over many runs; it was used to generate the dataset.",
+    "**Adaptive Runge–Kutta (RK45, Dormand–Prince) with event detection** (SciPy solve_ivp). The integration stops exactly when |x| = h, so each smooth segment (wires slack or taut) is integrated separately and the kink in F_{s} is never stepped over. With tight tolerances (rtol = 10^{−10}) it was used as the reference solution.",
+    "**Newmark-β method** (average acceleration, γ = 1/2, β = 1/4), the standard implicit method of structural dynamics. At each step the nonlinear equilibrium equation is solved by Newton iterations.",
+    "**Central difference method**, the explicit second-order method of structural dynamics, with the velocity taken as the backward difference (x_{i} − x_{i−1})/Δt.",
+  ]),
+  p("For the Newmark-β method, the displacement at step i+1 is found from the residual R and the effective stiffness K_{eff}:"),
+  eq("newmark", "R = M ẍ_{i+1} + c ẋ_{i+1} + μMg tanh(ẋ_{i+1}/v_{ε}) + F_{s}(x_{i+1}) − F(t_{i+1}),    K_{eff} = M/(βΔt²) + c_{eff}γ/(βΔt) + K_{t}(x_{i+1})"),
+  p("Here ẍ_{i+1} and ẋ_{i+1} are expressed in terms of x_{i+1} by the Newmark relations, and c_{eff} includes the derivative of the friction term."),
+  h2("5.2 Accuracy and cost"),
+  p("The methods were compared at the experimental configuration for three cases: a free vibration released from 12 cm, and forced vibration with A = 0.7 N at 2.5 Hz (wires engaging about 30 times in 5 s) and at 6 Hz (wires slack). Table {tab:num} gives the maximum error in x(t) with respect to the reference solution, and Fig. {fig:num} compares the time histories."),
+  tab("num", "Maximum displacement error (mm) of the numerical methods with respect to the reference solution, and computing time for the 2.5 Hz case", ["Method", "Δt (ms)", "Free, x₀ = 12 cm", "Forced, 2.5 Hz", "Forced, 6 Hz", "CPU time (s)"],
+    [["RK4", "1.0", "0.20", "20.2", "0.16", "0.15"], ["RK4", "0.25", "0.20", "4.41", "0.014", "0.58"], ["RK4", "0.1", "0.20", "0.31", "0.010", "1.44"],
+     ["Newmark-β", "1.0", "0.22", "90.5", "0.22", "0.14"], ["Newmark-β", "0.25", "0.20", "1.46", "0.032", "0.55"], ["Newmark-β", "0.1", "0.20", "0.89", "0.010", "1.40"],
+     ["Central difference", "1.0", "0.36", "68.6", "0.48", "0.04"], ["Central difference", "0.25", "0.22", "30.1", "0.047", "0.15"], ["Central difference", "0.1", "0.21", "15.8", "0.012", "0.37"],
+     ["RK45 + events", "adaptive, rtol 10^{−6}", "0.31", "1.12", "0.27", "0.10"], ["RK45 + events", "adaptive, rtol 10^{−8}", "0.43", "0.23", "0.059", "0.19"]],
+    [1.8, 1.5, 1.2, 1.1, 1.0, 1.0], { align: ["left", "center", "center", "center", "center", "center"] }),
+  fig("num", "outputs/v2/numerical_methods/methods_comparison.png", 6.2, "Displacement computed with RK4, Newmark-β and central difference (Δt = 0.25 ms) against the reference solution (RK45 with event detection, rtol 10^{−10}); slack region shaded"),
+  p("The comparison leads to four observations:"),
+  nl([
+    "**Free vibration and the slack regime are easy.** For the free vibration and the 6 Hz case all methods agree with the reference to within 0.2–0.5 mm, against response amplitudes of several centimetres. The remaining 0.2 mm in the free vibration comes from the slow creep allowed by the smoothed friction law after the mass stops, and does not decrease with Δt.",
+    "**Repeated wire engagement is demanding.** In the 2.5 Hz case the wires engage on every cycle and errors accumulate from cycle to cycle. RK4 needs Δt = 0.1 ms (error 0.3 mm), Newmark-β gives the smallest error at Δt = 0.25 ms (1.5 mm), and the central difference method drifts badly (16 mm even at Δt = 0.1 ms), because its explicit backward velocity handles the friction term poorly.",
+    "**Event detection is the most efficient accurate method** for a single run, since the steps are adapted between engagements and the kink is located exactly.",
+    "**The dataset step is adequate for its purpose.** RK4 with Δt = 0.25 ms was used for the dataset because it can be vectorised over thousands of runs. Its error in the most sensitive regime (about 4 mm on a 12 cm response) is small compared with the run-to-run sensitivity of that regime, and negligible elsewhere.",
+  ]),
+

@@ -1,0 +1,50 @@
+train 615 val 96 test 289 records
+Linear FIR ...
+MLP ...
+  MLP best val MSE (norm) 0.1956
+LSTM ...
+  LSTM epoch 10: val 0.3450 (best 0.3450)
+  LSTM epoch 20: val 0.2723 (best 0.1947)
+  LSTM epoch 30: val 0.2947 (best 0.1782)
+  LSTM epoch 40: val 0.1756 (best 0.1756)
+  LSTM epoch 50: val 0.2203 (best 0.1691)
+  LSTM epoch 60: val 0.1846 (best 0.1658)
+  LSTM epoch 70: val 0.1947 (best 0.1658)
+  LSTM epoch 80: val 0.1912 (best 0.1658)
+Hybrid ...
+  Hybrid epoch 10: val 0.1499 (best 0.1499)
+  Hybrid epoch 20: val 0.1574 (best 0.1497)
+  Hybrid epoch 30: val 0.1838 (best 0.1497)
+  Hybrid epoch 40: val 0.1802 (best 0.1497)
+  Hybrid epoch 50: val 0.1620 (best 0.1497)
+  Hybrid epoch 60: val 0.1863 (best 0.1497)
+  Hybrid epoch 70: val 0.1872 (best 0.1497)
+  Hybrid epoch 80: val 0.1896 (best 0.1497)
+                                       nrmse_median  nrmse_dyn_median  peak_err_pct
+model               split                                                          
+Hybrid physics+LSTM test                      0.431             0.433         7.373
+                    test_unseen_slack         0.557             0.405        11.853
+LSTM                test                      0.498             0.361        15.305
+                    test_unseen_slack         0.636             0.352        18.240
+Linear FIR          test                      0.796             0.437        23.529
+                    test_unseen_slack         0.970             0.414        31.544
+MLP (NFIR)          test                      0.552             0.379         9.589
+                    test_unseen_slack         0.658             0.423        13.484
+Physics (nominal)   test                      0.424             0.370         6.663
+                    test_unseen_slack         0.548             0.309        10.119
+family               random   sine  sweep_down  sweep_up
+model                                                   
+Hybrid physics+LSTM   0.367  0.600       0.231     0.279
+LSTM                  0.376  0.404       0.241     0.242
+Linear FIR            0.717  0.342       0.369     0.430
+MLP (NFIR)            0.392  0.677       0.271     0.289
+Physics (nominal)     0.359  0.333       0.245     0.282
+FRC amplitude median abs error %:
+ model
+Hybrid physics+LSTM    16.4
+LSTM                   15.6
+Linear FIR             17.9
+MLP (NFIR)             28.4
+Physics (nominal)      26.3
+saved to D:\BTP\outputs\ml
+EXIT 0

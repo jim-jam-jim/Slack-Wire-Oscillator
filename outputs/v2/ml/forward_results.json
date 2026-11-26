@@ -1,0 +1,69 @@
+{
+ "feature_models": {
+  "log10 steady amplitude": {
+   "MLP": {
+    "R2_test": 0.9879490726843089,
+    "MAE_test": 0.04198135269008089,
+    "R2_experimental_config": 0.9821413252060242,
+    "MAE_experimental_config": 0.043830417436110235
+   },
+   "Gradient boosting": {
+    "R2_test": 0.9828902973111663,
+    "MAE_test": 0.050314189225851846,
+    "R2_experimental_config": 0.9808156917738545,
+    "MAE_experimental_config": 0.051280935818751636
+   }
+  },
+  "engagements per s": {
+   "MLP": {
+    "R2_test": 0.6296252382818662,
+    "MAE_test": 0.8344152021104762,
+    "R2_experimental_config": 0.5424584816998144,
+    "MAE_experimental_config": 0.7804287732669538
+   },
+   "Gradient boosting": {
+    "R2_test": 0.5115936860243897,
+    "MAE_test": 1.1092920995062026,
+    "R2_experimental_config": 0.45655813441609383,
+    "MAE_experimental_config": 0.9627837878132456
+   }
+  },
+  "log10 RMS acceleration": {
+   "MLP": {
+    "R2_test": 0.98458864068683,
+    "MAE_test": 0.023335305555643646,
+    "R2_experimental_config": 0.9640078830255606,
+    "MAE_experimental_config": 0.027045073016593018
+   },
+   "Gradient boosting": {
+    "R2_test": 0.9636573994257341,
+    "MAE_test": 0.03522553184726181,
+    "R2_experimental_config": 0.946276664663078,
+    "MAE_experimental_config": 0.036848490843802796
+   }
+  },
+  "free: number of engagements": {
+   "Gradient boosting": {
+    "R2_test": 0.9630808593387651,
+    "MAE_test": 0.2885923024136896
+   }
+  },
+  "free: |final rest position| [cm]": {
+   "Gradient boosting": {
+    "R2_test": 0.0540269948302865,
+    "MAE_test": 1.200554347024326
+   }
+  }
+ },
+ "lstm_forced": {
+  "train_runs": 2500,
+  "test": {
+   "NRMSE_median": 0.5287610292434692,
+   "amplitude_error_median_%": 7.980802536010742
+  },
+  "experimental_config": {
+   "NRMSE_median": 0.46077269315719604,
+   "amplitude_error_median_%": 8.35866641998291
+  }
+ }
+}

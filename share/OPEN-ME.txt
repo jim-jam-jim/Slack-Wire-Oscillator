@@ -1,0 +1,14 @@
+SLACK-WIRE 3D LABORATORY — THREE.JS EDITION
+
+1. Extract the ZIP if applicable.
+2. Open Slack-Wire-3D-Virtual-Lab.html in Chrome, Edge, Firefox or Safari on a computer.
+3. Choose Whole lab to explore the room, or Apparatus for the experimental rig.
+4. Drag to orbit, scroll to zoom, and click a component to inspect it.
+5. Use Set release to drag and release the mass, or use its release-position slider.
+6. For report-matched forcing choose Forced vibration, then Motion > Reproduce a report test.
+
+No installation or internet connection is needed. The HTML includes the 3D engine, model, controls and styles. A WebGL 2 capable browser is needed for the full scene; a schematic compatibility view is provided if graphics initialization fails.
+
+Download the file before opening: email and messaging-app previews may not execute interactive HTML. A laptop or desktop is recommended.
+
+The room is illustrative. The oscillator uses the project's verified one-degree-of-freedom model. The shaker stroke is an equivalent displacement derived from the force input, not measured table travel. The room oscilloscope display is illustrative; quantitative results are the live values, graphs and CSV. Forced runs start from rest; report presets reproduce the saved numerical response. These are model predictions, not new physical measurements.

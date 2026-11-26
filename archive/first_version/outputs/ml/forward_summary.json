@@ -1,0 +1,118 @@
+{
+ "by_split": [
+  {
+   "model": "Hybrid physics+LSTM",
+   "split": "test",
+   "nrmse_median": 0.431,
+   "nrmse_dyn_median": 0.433,
+   "peak_err_pct": 7.373
+  },
+  {
+   "model": "Hybrid physics+LSTM",
+   "split": "test_unseen_slack",
+   "nrmse_median": 0.557,
+   "nrmse_dyn_median": 0.405,
+   "peak_err_pct": 11.853
+  },
+  {
+   "model": "LSTM",
+   "split": "test",
+   "nrmse_median": 0.498,
+   "nrmse_dyn_median": 0.361,
+   "peak_err_pct": 15.305
+  },
+  {
+   "model": "LSTM",
+   "split": "test_unseen_slack",
+   "nrmse_median": 0.636,
+   "nrmse_dyn_median": 0.352,
+   "peak_err_pct": 18.24
+  },
+  {
+   "model": "Linear FIR",
+   "split": "test",
+   "nrmse_median": 0.796,
+   "nrmse_dyn_median": 0.437,
+   "peak_err_pct": 23.529
+  },
+  {
+   "model": "Linear FIR",
+   "split": "test_unseen_slack",
+   "nrmse_median": 0.97,
+   "nrmse_dyn_median": 0.414,
+   "peak_err_pct": 31.544
+  },
+  {
+   "model": "MLP (NFIR)",
+   "split": "test",
+   "nrmse_median": 0.552,
+   "nrmse_dyn_median": 0.379,
+   "peak_err_pct": 9.589
+  },
+  {
+   "model": "MLP (NFIR)",
+   "split": "test_unseen_slack",
+   "nrmse_median": 0.658,
+   "nrmse_dyn_median": 0.423,
+   "peak_err_pct": 13.484
+  },
+  {
+   "model": "Physics (nominal)",
+   "split": "test",
+   "nrmse_median": 0.424,
+   "nrmse_dyn_median": 0.37,
+   "peak_err_pct": 6.663
+  },
+  {
+   "model": "Physics (nominal)",
+   "split": "test_unseen_slack",
+   "nrmse_median": 0.548,
+   "nrmse_dyn_median": 0.309,
+   "peak_err_pct": 10.119
+  }
+ ],
+ "by_family_median_nrmse_dyn": [
+  {
+   "model": "Hybrid physics+LSTM",
+   "random": 0.367,
+   "sine": 0.6,
+   "sweep_down": 0.231,
+   "sweep_up": 0.279
+  },
+  {
+   "model": "LSTM",
+   "random": 0.376,
+   "sine": 0.404,
+   "sweep_down": 0.241,
+   "sweep_up": 0.242
+  },
+  {
+   "model": "Linear FIR",
+   "random": 0.717,
+   "sine": 0.342,
+   "sweep_down": 0.369,
+   "sweep_up": 0.43
+  },
+  {
+   "model": "MLP (NFIR)",
+   "random": 0.392,
+   "sine": 0.677,
+   "sweep_down": 0.271,
+   "sweep_up": 0.289
+  },
+  {
+   "model": "Physics (nominal)",
+   "random": 0.359,
+   "sine": 0.333,
+   "sweep_down": 0.245,
+   "sweep_up": 0.282
+  }
+ ],
+ "frc_amp_err_pct": {
+  "Hybrid physics+LSTM": 16.394149353618655,
+  "LSTM": 15.562690010123449,
+  "Linear FIR": 17.869930013579673,
+  "MLP (NFIR)": 28.435883574581677,
+  "Physics (nominal)": 26.291097207049145
+ }
+}

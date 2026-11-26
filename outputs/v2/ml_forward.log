@@ -1,0 +1,105 @@
+{
+ "feature_models": {
+  "log10 steady amplitude": {
+   "MLP": {
+    "R2_test": 0.9879490726843089,
+    "MAE_test": 0.04198135269008089,
+    "R2_experimental_config": 0.9821413252060242,
+    "MAE_experimental_config": 0.043830417436110235
+   },
+   "Gradient boosting": {
+    "R2_test": 0.9828902973111663,
+    "MAE_test": 0.050314189225851846,
+    "R2_experimental_config": 0.9808156917738545,
+    "MAE_experimental_config": 0.051280935818751636
+   }
+  },
+  "engagements per s": {
+   "MLP": {
+    "R2_test": 0.6296252382818662,
+    "MAE_test": 0.8344152021104762,
+    "R2_experimental_config": 0.5424584816998144,
+    "MAE_experimental_config": 0.7804287732669538
+   },
+   "Gradient boosting": {
+    "R2_test": 0.5115936860243897,
+    "MAE_test": 1.1092920995062026,
+    "R2_experimental_config": 0.45655813441609383,
+    "MAE_experimental_config": 0.9627837878132456
+   }
+  },
+  "log10 RMS acceleration": {
+   "MLP": {
+    "R2_test": 0.98458864068683,
+    "MAE_test": 0.023335305555643646,
+    "R2_experimental_config": 0.9640078830255606,
+    "MAE_experimental_config": 0.027045073016593018
+   },
+   "Gradient boosting": {
+    "R2_test": 0.9636573994257341,
+    "MAE_test": 0.03522553184726181,
+    "R2_experimental_config": 0.946276664663078,
+    "MAE_experimental_config": 0.036848490843802796
+   }
+  },
+  "free: number of engagements": {
+   "Gradient boosting": {
+    "R2_test": 0.9630808593387651,
+    "MAE_test": 0.2885923024136896
+   }
+  },
+  "free: |final rest position| [cm]": {
+   "Gradient boosting": {
+    "R2_test": 0.0540269948302865,
+    "MAE_test": 1.200554347024326
+   }
+  }
+ }
+}
+  LSTM epoch 1/35: val 1.2947 (best 1.2947)
+  LSTM epoch 2/35: val 1.0567 (best 1.0567)
+  LSTM epoch 3/35: val 0.9487 (best 0.9487)
+  LSTM epoch 4/35: val 0.6292 (best 0.6292)
+  LSTM epoch 5/35: val 0.5770 (best 0.5770)
+  LSTM epoch 6/35: val 0.4885 (best 0.4885)
+  LSTM epoch 7/35: val 0.5146 (best 0.4885)
+  LSTM epoch 8/35: val 0.4870 (best 0.4870)
+  LSTM epoch 9/35: val 0.4439 (best 0.4439)
+  LSTM epoch 10/35: val 0.6523 (best 0.4439)
+  LSTM epoch 11/35: val 0.4015 (best 0.4015)
+  LSTM epoch 12/35: val 0.4991 (best 0.4015)
+  LSTM epoch 13/35: val 0.4447 (best 0.4015)
+  LSTM epoch 14/35: val 0.4304 (best 0.4015)
+  LSTM epoch 15/35: val 0.3697 (best 0.3697)
+  LSTM epoch 16/35: val 0.4182 (best 0.3697)
+  LSTM epoch 17/35: val 0.4629 (best 0.3697)
+  LSTM epoch 18/35: val 0.4153 (best 0.3697)
+  LSTM epoch 19/35: val 0.4768 (best 0.3697)
+  LSTM epoch 20/35: val 0.3909 (best 0.3697)
+  LSTM epoch 21/35: val 0.3401 (best 0.3401)
+  LSTM epoch 22/35: val 0.7589 (best 0.3401)
+  LSTM epoch 23/35: val 0.3284 (best 0.3284)
+  LSTM epoch 24/35: val 0.3343 (best 0.3284)
+  LSTM epoch 25/35: val 0.3205 (best 0.3205)
+  LSTM epoch 26/35: val 0.3179 (best 0.3179)
+  LSTM epoch 27/35: val 0.3481 (best 0.3179)
+  LSTM epoch 28/35: val 0.3190 (best 0.3179)
+  LSTM epoch 29/35: val 0.3134 (best 0.3134)
+  LSTM epoch 30/35: val 0.2996 (best 0.2996)
+  LSTM epoch 31/35: val 0.3277 (best 0.2996)
+  LSTM epoch 32/35: val 0.3029 (best 0.2996)
+  LSTM epoch 33/35: val 0.3000 (best 0.2996)
+  LSTM epoch 34/35: val 0.2849 (best 0.2849)
+  LSTM epoch 35/35: val 0.2984 (best 0.2849)
+{
+ "train_runs": 2500,
+ "test": {
+  "NRMSE_median": 0.5287610292434692,
+  "amplitude_error_median_%": 7.980802536010742
+ },
+ "experimental_config": {
+  "NRMSE_median": 0.46077269315719604,
+  "amplitude_error_median_%": 8.35866641998291
+ }
+}
+EXIT 0

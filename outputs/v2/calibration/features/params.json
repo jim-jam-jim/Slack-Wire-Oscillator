@@ -1,0 +1,99 @@
+{
+ "method": "burst-feature calibration",
+ "params": {
+  "c": 0.03047770601668147,
+  "mu": 0.11619655141467097,
+  "m": 0.7496893378604188,
+  "thr": 0.03719520827600181,
+  "gamma": 0.12136540827335973,
+  "EA_N": 4.024816152325101,
+  "fc_hz": 4.110292199614845,
+  "k_N_per_m": 26.374942020479036,
+  "omega_n_rad_s": 26.520403224928053
+ },
+ "loss": 3.528627481780981,
+ "runs": {
+  "Free_T1": {
+   "role": "fit",
+   "x0_m": -0.11249999999999999,
+   "nmse": 0.33021053991804594,
+   "burst_intervals_meas_s": [
+    0.266
+   ],
+   "burst_intervals_model_s": [
+    0.289
+   ]
+  },
+  "Free_T4": {
+   "role": "fit",
+   "x0_m": -0.1325,
+   "nmse": 0.4552543433333569,
+   "burst_intervals_meas_s": [
+    0.254,
+    0.317
+   ],
+   "burst_intervals_model_s": [
+    0.245,
+    0.343
+   ]
+  },
+  "Free_T7": {
+   "role": "fit",
+   "x0_m": -0.135,
+   "nmse": 0.3455221600753018,
+   "burst_intervals_meas_s": [
+    0.277
+   ],
+   "burst_intervals_model_s": [
+    0.241,
+    0.333
+   ]
+  },
+  "Free_T2": {
+   "role": "validation",
+   "x0_m": -0.1325,
+   "nmse": 0.35215515510220846,
+   "burst_intervals_meas_s": [
+    0.289
+   ],
+   "burst_intervals_model_s": [
+    0.245,
+    0.343
+   ]
+  },
+  "Free_T5": {
+   "role": "validation",
+   "x0_m": -0.1275,
+   "nmse": 0.7852271824471201,
+   "burst_intervals_meas_s": [],
+   "burst_intervals_model_s": [
+    0.254,
+    0.364
+   ]
+  },
+  "Free_T9": {
+   "role": "validation",
+   "x0_m": -0.11499999999999999,
+   "nmse": 0.32950799508410306,
+   "burst_intervals_meas_s": [
+    0.287
+   ],
+   "burst_intervals_model_s": [
+    0.282
+   ]
+  },
+  "Free_T10": {
+   "role": "validation",
+   "x0_m": -0.13,
+   "nmse": 0.5886521317311667,
+   "burst_intervals_meas_s": [
+    0.253
+   ],
+   "burst_intervals_model_s": [
+    0.249,
+    0.353
+   ]
+  }
+ },
+ "val_mean_nmse": 0.5138856160911496
+}

@@ -1,0 +1,6 @@
+.npm-cache/
+node_modules/
+~$*
+# exceed GitHub 100MB file limit
+dataset/forced.npz
+archive/first_version/synthetic_data/sine.npz

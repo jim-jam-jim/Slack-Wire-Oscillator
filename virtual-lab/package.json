@@ -1,0 +1,13 @@
+{
+  "name": "slack-wire-3d-lab",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Offline Three.js experimental laboratory with report-verified slack-wire dynamics",
+  "scripts": {
+    "build": "esbuild lab3d.js --bundle --format=iife --global-name=Lab3D --minify --legal-comments=inline --outfile=lab3d.bundle.js",
+    "test": "node physics.test.js && node rig3d.test.js",
+    "share": "python package_share.py"
+  },
+  "dependencies": {"three": "0.180.0"},
+  "devDependencies": {"esbuild": "0.25.9"}
+}
